@@ -11,7 +11,9 @@ StageBandit is intended to be platform for art students (and emerging talents) a
 To learn more about StageBandit, please visit this link: [StageBandit Intro Video](https://vimeo.com/161032966).
 
 ## **Job Titles:** 
-CTO (Project Manager) + Front End and Back End Developers
+* CTO (Project Manager)
+* Front End
+* Back End Developers
 
 ## **Responsibilities:** 
 Create a responsive website with scaling capability to serve thousands of users as a prototype. 
